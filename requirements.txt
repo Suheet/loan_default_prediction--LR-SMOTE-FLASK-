@@ -1,0 +1,20 @@
+# Core libraries
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+
+# Web app
+flask
+
+# Notebook / dev
+jupyter

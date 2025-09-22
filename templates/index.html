@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Prediction App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Loan Default Prediction</h1>
+
+    <form action="{{ url_for('predict') }}" method="post">
+        <!-- Numeric Inputs -->
+        <input type="number" name="age" placeholder="Age"/><br>
+        <input type="number" name="income" placeholder="Income"/><br>
+        <input type="number" name="loanamount" placeholder="Loan Amount"/><br>
+        <input type="number" name="creditscore" placeholder="Credit Score"/><br>
+        <input type="number" name="monthsemployed" placeholder="Months Employed"/><br>
+        <input type="number" name="numcreditlines" placeholder="Number of Credit Lines"/><br>
+        <input type="number" name="interestrate" placeholder="Interest Rate" step="0.01"/><br>
+        <input type="number" name="loanterm" placeholder="Loan Term"/><br>
+        <input type="number" name="dtiratio" placeholder="DTI Ratio" step="0.01"/><br><br>
+
+        <!-- Education -->
+        <p>Education</p>
+        <input type="radio" name="education" value="High School" required>High School<br>
+        <input type="radio" name="education" value="Bachelor's">Bachelor's<br>
+        <input type="radio" name="education" value="Master's">Master's<br>
+        <input type="radio" name="education" value="PhD">PhD<br><br>
+
+        <!-- Employment Type -->
+        <p>Employment Type</p>
+        <input type="radio" name="employmenttype" value="Full-time" required>Full-time<br>
+        <input type="radio" name="employmenttype" value="Unemployed">Unemployed<br>
+        <input type="radio" name="employmenttype" value="Self-employed">Self-employed<br>
+        <input type="radio" name="employmenttype" value="Part-time">Part-time<br><br>
+
+        <!-- Marital Status -->
+        <p>Marital Status</p>
+        <input type="radio" name="maritalstatus" value="Divorced" required>Divorced<br>
+        <input type="radio" name="maritalstatus" value="Married">Married<br>
+        <input type="radio" name="maritalstatus" value="Single">Single<br><br>
+
+        <!-- Has Mortgage -->
+        <p>Has Mortgage</p>
+        <input type="radio" name="hasmortgage" value="Yes" required>Yes<br>
+        <input type="radio" name="hasmortgage" value="No">No<br><br>
+
+        <!-- Has Dependents -->
+        <p>Has Dependents</p>
+        <input type="radio" name="hasdependants" value="Yes" required>Yes<br>
+        <input type="radio" name="hasdependants" value="No">No<br><br>
+
+        <!-- Loan Purpose -->
+        <p>Loan Purpose</p>
+        <input type="radio" name="loanpurpose" value="Other" required>Other<br>
+        <input type="radio" name="loanpurpose" value="Auto">Auto<br>
+        <input type="radio" name="loanpurpose" value="Business">Business<br>
+        <input type="radio" name="loanpurpose" value="Home">Home<br>
+        <input type="radio" name="loanpurpose" value="Education">Education<br><br>
+
+        <!-- Has Co-signer -->
+        <p>Has Co-signer</p>
+        <input type="radio" name="hascosigner" value="Yes" required>Yes<br>
+        <input type="radio" name="hascosigner" value="No">No<br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction_text %}
+        <h2>{{ prediction_text }}</h2>
+    {% endif %}
+</body>
+</html>
