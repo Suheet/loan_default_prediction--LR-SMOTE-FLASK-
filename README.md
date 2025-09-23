@@ -63,7 +63,7 @@ Frontend: Lightweight HTML/CSS with light/dark mode toggle and accessible form c
 ### 1. Training the Model  
 Running `main.py` trains the Logistic Regression model with SMOTE and saves `model.pkl`.
 
-![Training Output](screenshots/training_output.png)
+![Training Output](screenshots/training.png)
 
 ---
 
@@ -77,21 +77,9 @@ User-friendly web interface built with Flask to input loan applicant details.
 ### 3. Flask Web App – Prediction Result  
 After submitting details, the app shows the **prediction** (Default / No Default).
 
-![Prediction Result](screenshots/prediction_result.png)
+![Prediction Result](screenshots/results.png)
 
 ---
-
-### 4. Project Directory Structure  
-Organized folder layout with code, requirements, and saved model.
-
-![Project Directory](screenshots/project_structure.png)
-
----
-
-### 5. Accuracy Report (Optional)  
-Model evaluation metrics printed after training.
-
-![Accuracy Report](screenshots/accuracy_output.png)
 ## Running Tests
 
 To run tests, run the following command
