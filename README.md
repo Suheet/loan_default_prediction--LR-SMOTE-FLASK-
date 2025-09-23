@@ -58,28 +58,40 @@ Reproducibility: Fixed random seeds (random_state=69) in train/test split and SM
 
 Modular code: Training, averaging utilities, and Flask app separated into main.py, average.py, and app.py for clarity and easier testing.
 
-Frontend: Lightweight HTML/CSS with light/dark mode toggle and accessible form controls (labels, placeholders).
-# Screenshots
+Frontend: Lightweight HTML/CSS with light/dark mode toggle and accessible form controls (labels, placeholders).## 📸 Screenshots
 
-1. Dataset Preview (screenshots/dataset.png)
+### 1. Training the Model  
+Running `main.py` trains the Logistic Regression model with SMOTE and saves `model.pkl`.
 
-A preview of the dataset used for model training (first few rows).
-screenshots/dataset.png
+![Training Output](screenshots/training_output.png)
 
-2. Model Training Output (screenshots/training.png)
+---
 
-Console output showing training completion and test accuracy.
-screenshots/training.png
+### 2. Flask Web App – Input Form  
+User-friendly web interface built with Flask to input loan applicant details.
 
-3. Web App - Input Form (screenshots/flask_form.png)
+![Flask App Form](screenshots/flask_form.png)
 
-The Flask app input form where users enter features to predict default.
-screenshots/flask_form.png
+---
 
-4. Web App - Prediction Result (screenshots/result.png)
+### 3. Flask Web App – Prediction Result  
+After submitting details, the app shows the **prediction** (Default / No Default).
 
-The result page showing the predicted probability and prediction label.
-screenshots/result.png
+![Prediction Result](screenshots/prediction_result.png)
+
+---
+
+### 4. Project Directory Structure  
+Organized folder layout with code, requirements, and saved model.
+
+![Project Directory](screenshots/project_structure.png)
+
+---
+
+### 5. Accuracy Report (Optional)  
+Model evaluation metrics printed after training.
+
+![Accuracy Report](screenshots/accuracy_output.png)
 ## Running Tests
 
 To run tests, run the following command
